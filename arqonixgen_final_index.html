@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Arqonixgen Semiconductor Pvt Ltd</title>
+  <meta name="description" content="Verification Engineering for Next-Generation Silicon | Arqonixgen Semiconductor Pvt Ltd">
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #000000;
+      --fg: #ffffff;
+      --muted: #9ca3af;
+      --border: #1f2933;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(0,0,0,0.9);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(6px);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 24px;
+    }
+
+    nav a {
+      margin-left: 36px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    nav a:hover { color: var(--fg); }
+
+    section {
+      padding: 140px 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    h1, h2, h3 {
+      font-weight: 500;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: clamp(40px, 6vw, 64px);
+      max-width: 900px;
+    }
+
+    h3 {
+      font-size: 32px;
+      margin-bottom: 28px;
+    }
+
+    p {
+      color: var(--muted);
+      max-width: 760px;
+      font-size: 18px;
+    }
+
+    .hero {
+      padding: 180px 24px;
+      background: radial-gradient(1200px 500px at 50% -10%, #111827, #000);
+    }
+
+    .hero span {
+      color: #a1a1aa;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 36px;
+      padding: 14px 30px;
+      background: #ffffff;
+      color: #000000;
+      border-radius: 999px;
+      font-weight: 500;
+      transition: transform .2s ease, opacity .2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.9;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 48px;
+    }
+
+    ul {
+      list-style: disc;
+      margin-left: 20px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 40px 24px;
+      color: #6b7280;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container" style="display:flex;justify-content:space-between;align-items:center;">
+    <strong>Arqonixgen Semiconductor Pvt Ltd</strong>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h2>
+      Verification Engineering<br>
+      <span>for Next‑Generation Silicon</span>
+    </h2>
+    <p style="margin-top:36px;">
+      Arqonixgen Semiconductor Pvt Ltd delivers advanced ASIC and SoC verification
+      services for complex, high‑performance semiconductor designs.
+    </p>
+    <a href="mailto:contact@arqonixgen.com" class="btn">Contact Us</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container grid">
+    <h3>About Arqonixgen</h3>
+    <p>
+      Arqonixgen Semiconductor Pvt Ltd is a focused semiconductor engineering services
+      company specializing in functional verification, protocol compliance, and
+      verification sign‑off for ASIC and SoC programs.
+    </p>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <h3>Services</h3>
+    <div class="grid">
+      <div>
+        <h4>ASIC / SoC Verification</h4>
+        <p>End‑to‑end verification from planning to coverage closure and sign‑off.</p>
+      </div>
+      <div>
+        <h4>Protocol Verification</h4>
+        <p>PCIe, CXL, DDR, AXI, and high‑speed interconnects.</p>
+      </div>
+      <div>
+        <h4>Verification Methodology</h4>
+        <p>UVM, assertion‑based, and coverage‑driven verification flows.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="expertise">
+  <div class="container">
+    <h3>Technical Expertise</h3>
+    <div class="grid">
+      <ul>
+        <li>SystemVerilog, UVM, SVA</li>
+        <li>PCIe Gen3 / Gen4 / Gen5, CXL</li>
+        <li>DDR4, DDR5, LPDDR</li>
+      </ul>
+      <ul>
+        <li>SoC & CPU Subsystems</li>
+        <li>Simulation, Emulation & Debug</li>
+        <li>Regression & Coverage Closure</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <h3>Contact</h3>
+    <p>
+      Phone: +91 6239214269<br>
+      Email: <a href="mailto:contact@arqonixgen.com">contact@arqonixgen.com</a>
+    </p>
+    <a href="mailto:contact@arqonixgen.com" class="btn">Get in Touch</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Arqonixgen Semiconductor Pvt Ltd. All rights reserved.
+</footer>
+
+</body>
+</html>
